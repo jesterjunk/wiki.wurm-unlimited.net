@@ -13,4 +13,7 @@
 <br>
 <br>
 <br>The process used to extract a page is explained in this ChatGPT session.
-<br>https://chatgpt.com/share/6b125fff-3660-83e9-81dd-5102825cd3ce
+<br>
+<br><strong><code> Shared:</code></strong>&nbsp;&nbsp;<a href="https://chatgpt.com/share/6b125fff-3660-83e9-81dd-5102825cd3ce">https://chatgpt.com/share/6b125fff-3660-83e9-81dd-5102825cd3ce</a>
+<br>
+<br><strong><code>Private:</code></strong>&nbsp;&nbsp;<a href="https://chatgpt.com/c/6b125ad7-5fa0-83ea-be8e-46a7cf092bd4">https://chatgpt.com/c/6b125ad7-5fa0-83ea-be8e-46a7cf092bd4</a>
