@@ -1,4 +1,18 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;sha256-wq5tfIzNulvnOyChhDgUFuP0/IRwIhc/oLBHEvmz7YA=&#x27;; style-src &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;"><title>Random page – Wurm Unlimited Wiki archive</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:900px;margin:1rem auto;padding:1rem}a{color:#0645ad}</style></head><body><nav><a href="index.html">Wiki homepage</a> · <a href="archive-index.html">Complete archive listing</a></nav><h1>Random page</h1><p>Choosing a random archived article… If navigation does not occur, choose an article below.</p><p><a href="random.html">Try again</a></p><ul id="random-candidates"><li><a href="page/3D_Stuff_Mod.html">3D Stuff Mod</a></li>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;sha256-7Whjm0uuJYJaR7Yid1ybdAFwFdcNRjACHIZgI9ec/oE=&#x27;; style-src &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;"><title>Random page – Wurm Unlimited Wiki archive</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:900px;margin:1rem auto;padding:1rem}a{color:#0645ad}html.random-redirecting body{visibility:hidden}</style><script>(() => {
+  "use strict";
+  const links = ["page/3D_Stuff_Mod.html","page/Ago%27s_Server_Mods.html","page/Alchemy.html","page/Alchemy_Mod.html","page/Altars_Mod.html","page/Archery_Mod.html","page/Awakening.html","page/Awakening_%28economy%29.html","page/Awakening_%28infestations%29.html","page/Awakening_%28kingdoms%29.html","page/Awakening_%28lore%29.html","page/Awakening_%28pvp%29.html","page/Awakening_%28religion%29.html","page/Awakening_%28server_mods%29.html","page/Awakening_Server_Mod.html","page/Bdew_Server_Mod_Tools_Mod.html","page/Beanland.html","page/Better_Farming_Mod.html","page/Better_Light_Mod.html","page/Bounty_Mod_%28Coldie%27s_version%29.html","page/Budda%27s_Server_Mods.html","page/Building_Skill_Mod.html","page/Cavus_Nostra_Mod.html","page/Combiner_Mod.html","page/Common_Library_Mod.html","page/Common_Tweaks_Mod.html","page/DPS_Mod.html","page/Decorations_Mod.html","page/Dungeon_Mod.html","page/Dye_Maker_Mod.html","page/Epic_Curve_Mod.html","page/Event_Mod.html","page/Fishmonger_Mod.html","page/GM_Deed_Marker_Mod.html","page/Halloween_Mod.html","page/Highway_Portals_Mod.html","page/Iconzz_Mod.html","page/Kenabil%27s_Map_Viewer.html","page/Lead_More_Mod.html","page/Leadables_Mod.html","page/List_of_Wurm_Creatures.html","page/Max_Mob_Count_Mod.html","page/Milk_Reset_Mod.html","page/Model_Me_Impressed_Mod.html","page/One_Tile_Mining_Mod.html","page/Otherlands.html","page/Paintings_Mod.html","page/Piggy_Bank_Mod.html","page/Planters_Mod.html","page/Repair_Tower_Mod.html","page/Rift_Event_Mod.html","page/Roll_Mod.html","page/Shipping_Trader_Route_Mod.html","page/Tent_Sleep_Mod.html","page/Unleash_Mod.html"];
+  if (!links.length) return;
+  const root = document.documentElement;
+  const reveal = () => root.classList.remove("random-redirecting");
+  root.classList.add("random-redirecting");
+  // If navigation is blocked or stalls, make the fallback usable again.
+  window.setTimeout(reveal, 5000);
+  try {
+    window.location.replace(links[Math.floor(Math.random() * links.length)]);
+  } catch (error) {
+    reveal();
+  }
+})();</script></head><body><nav><a href="index.html">Wiki homepage</a> · <a href="archive-index.html">Complete archive listing</a></nav><h1>Random page</h1><p>Choosing a random archived article… If navigation does not occur, choose an article below.</p><p><a href="random.html">Try again</a></p><ul id="random-candidates"><li><a href="page/3D_Stuff_Mod.html">3D Stuff Mod</a></li>
 <li><a href="page/Ago%27s_Server_Mods.html">Ago&#x27;s Server Mods</a></li>
 <li><a href="page/Alchemy.html">Alchemy</a></li>
 <li><a href="page/Alchemy_Mod.html">Alchemy Mod</a></li>
@@ -52,11 +66,4 @@
 <li><a href="page/Roll_Mod.html">Roll Mod</a></li>
 <li><a href="page/Shipping_Trader_Route_Mod.html">Shipping Trader Route Mod</a></li>
 <li><a href="page/Tent_Sleep_Mod.html">Tent Sleep Mod</a></li>
-<li><a href="page/Unleash_Mod.html">Unleash Mod</a></li></ul><script>(() => {
-  "use strict";
-  const links = document.querySelectorAll("#random-candidates a[href]");
-  if (links.length) {
-    const chosen = links[Math.floor(Math.random() * links.length)];
-    window.location.replace(chosen.href);
-  }
-})();</script></body></html>
+<li><a href="page/Unleash_Mod.html">Unleash Mod</a></li></ul></body></html>
