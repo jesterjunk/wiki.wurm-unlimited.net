@@ -20,13 +20,60 @@
       return url.href;
     } catch (_) { return null; }
   }
+  function updateLabel(link, original, href) {
+    // Only rewrite the old URL itself, never a descriptive label or a longer URL.
+    // Work on text nodes, not innerHTML, to retain markup and avoid HTML injection.
+    const label = link.textContent;
+    if (!label || typeof original !== 'string') return;
+    const old = original.trim();
+    if (!old) return;
+    const ranges = [];
+    if (external(label.trim()) === external(old)) {
+      const start = label.length - label.trimStart().length;
+      ranges.push([start, start + label.trim().length]);
+    } else {
+      // Also allow a literal URL token embedded in a longer label. Do not
+      // match prefixes of paths, queries, fragments or other longer URLs.
+      for (let start = label.indexOf(old); start !== -1; start = label.indexOf(old, start + old.length)) {
+        const end = start + old.length;
+        if ((start === 0 || /[\s(\[{"']/.test(label[start - 1])) &&
+            (end === label.length || /[\s)\]}"']/.test(label[end]))) ranges.push([start, end]);
+      }
+    }
+    if (!ranges.length) return;
+    const nodes = [];
+    let offset = 0;
+    function collect(node) {
+      if (node.nodeType === 3) {
+        const end = offset + node.data.length;
+        nodes.push({node, start: offset, end});
+        offset = end;
+      } else {
+        for (const child of node.childNodes) collect(child);
+      }
+    }
+    collect(link);
+    // Reverse order keeps the offsets for earlier matches valid. For a URL
+    // split across text nodes, insert the replacement at its original start.
+    for (const [start, end] of ranges.reverse()) {
+      let inserted = false;
+      for (const item of nodes) {
+        if (item.end <= start || item.start >= end) continue;
+        const from = Math.max(0, start - item.start);
+        const to = Math.min(item.end, end) - item.start;
+        item.node.data = item.node.data.slice(0, from) + (inserted ? '' : href) + item.node.data.slice(to);
+        inserted = true;
+      }
+    }
+  }
   function unlock(replacements) {
     // Compute every destination before restoring any href. No asynchronous gap.
     const resolved = links.map(link => {
       const original = link.getAttribute(attr);
-      return [link, replacements.get(external(original)) || original];
+      return [link, original, replacements.get(external(original)) || original];
     });
-    for (const [link, href] of resolved) {
+    for (const [link, original, href] of resolved) {
+      if (href !== original) updateLabel(link, original, href);
       link.setAttribute('href', href);
       link.removeAttribute(attr);
     }

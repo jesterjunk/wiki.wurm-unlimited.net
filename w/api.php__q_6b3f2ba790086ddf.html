@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 <html class="client-nojs" dir="ltr" lang="en">
-<head><meta charset="utf-8"/><meta content="default-src 'none'; img-src data:; style-src 'unsafe-inline' data:; font-src data:; media-src data:; base-uri 'none'; form-action 'self'; script-src 'sha256-ajGVzMomcWYqYRJNry78zxqoU/AX6a0j/6rNx2vh4xE='; connect-src 'self'" http-equiv="Content-Security-Policy"/><script defer src="../url-replacements.js" integrity="sha256-ajGVzMomcWYqYRJNry78zxqoU/AX6a0j/6rNx2vh4xE="></script><style id="wurm-url-gate-style">
+<head><meta charset="utf-8"/><meta content="default-src 'none'; img-src data:; style-src 'unsafe-inline' data:; font-src data:; media-src data:; base-uri 'none'; form-action 'self'; script-src 'sha256-e/zolvmfH/oySoO26rPgrdM0/oTC9vfbz4Hql9HsvKA='; connect-src 'self'" http-equiv="Content-Security-Policy"/><script defer="" integrity="sha256-e/zolvmfH/oySoO26rPgrdM0/oTC9vfbz4Hql9HsvKA=" src="../url-replacements.js"></script><style id="wurm-url-gate-style">
 #wurm-url-gate[hidden],#wurm-url-gate [hidden]{display:none!important}
 #wurm-url-gate{position:fixed;bottom:1rem;right:1rem;z-index:2147483647;box-sizing:border-box;width:min(26rem,calc(100% - 2rem));padding:1rem;background:#fff;color:#202122;border:1px solid #a2a9b1;border-radius:4px;box-shadow:0 2px 12px #0003;font:14px/1.5 sans-serif;text-align:left}
 #wurm-url-gate strong{display:block;font-size:16px;color:#202122}#wurm-url-gate p{margin:.5em 0;color:#202122}#wurm-url-gate button{margin:.35em .4em 0 0;padding:.4em .7em;color:#202122;background:#f8f9fa;border:1px solid #a2a9b1;cursor:pointer}
@@ -24,7 +24,7 @@ a[data-wurm-pending-url],area[data-wurm-pending-url]{cursor:wait!important;color
 
 <!--[if lt IE 9]><script src="/w/resources/lib/html5shiv/html5shiv.js"></script><![endif]-->
 <style>.archive-missing { text-decoration: underline dotted; }</style></head>
-<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns--1 ns-special mw-special-ApiHelp page-Special_ApiHelp rootpage-Special_ApiHelp skin-apioutput action-view"><aside id="wurm-url-gate" data-state="loading" role="status" aria-live="polite"><strong>Updating external links</strong><p id="wurm-url-message">External links are locked until URL replacements load. JavaScript is required.</p><button type="button" id="wurm-url-retry" hidden>Retry</button><button type="button" id="wurm-url-originals" hidden>Use original links</button></aside>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns--1 ns-special mw-special-ApiHelp page-Special_ApiHelp rootpage-Special_ApiHelp skin-apioutput action-view"><aside aria-live="polite" data-state="loading" id="wurm-url-gate" role="status"><strong>Updating external links</strong><p id="wurm-url-message">External links are locked until URL replacements load. JavaScript is required.</p><button hidden="" id="wurm-url-retry" type="button">Retry</button><button hidden="" id="wurm-url-originals" type="button">Use original links</button></aside>
 <div class="mw-body" role="main">
 <h1 class="firstHeading">MediaWiki API help</h1>
 <div class="mw-body-content">
@@ -34,7 +34,7 @@ a[data-wurm-pending-url],area[data-wurm-pending-url]{cursor:wait!important;color
 <div class="apihelp-block apihelp-flags"><ul><li><span class="apihelp-flag-readrights">This module requires read rights.</span></li><li><span class="apihelp-flag-writerights">This module requires write rights.</span></li><li><span class="apihelp-flag-mustbeposted">This module only accepts POST requests.</span></li><li><span class="apihelp-source">Source: <span dir="ltr" lang="en">MediaWiki</span></span></li><li><span class="apihelp-license">License: <a class="archive-missing" data-archive-missing="https://wiki.wurm-unlimited.net/page/Special:Version/License/MediaWiki" href="https://wiki.wurm-unlimited.net/page/Special:Version/License/MediaWiki" title="Special:Version/License/MediaWiki [Not available in this static export]"><span dir="ltr" lang="en">GPL-2.0-or-later</span></a></span></li></ul></div>
 <p>Send a password reset email to a user.
 </p>
-<div class="apihelp-block apihelp-help-urls"><ul><li><a dir="ltr" data-wurm-pending-url="https://www.mediawiki.org/wiki/Special:MyLanguage/API:Manage_authentication_data">https://www.mediawiki.org/wiki/Special:MyLanguage/API:Manage_authentication_data</a></li></ul></div>
+<div class="apihelp-block apihelp-help-urls"><ul><li><a data-wurm-pending-url="https://www.mediawiki.org/wiki/Special:MyLanguage/API:Manage_authentication_data" dir="ltr">https://www.mediawiki.org/wiki/Special:MyLanguage/API:Manage_authentication_data</a></li></ul></div>
 <div class="apihelp-block apihelp-parameters"><div class="apihelp-block-head">Parameters:</div><dl><dt><span dir="ltr" lang="en">user</span></dt><dd class="description"><p>User being reset.
 </p></dd><dd class="info">Type: user name</dd><dt><span dir="ltr" lang="en">email</span></dt><dd class="description"><p>Email address of the user being reset.
 </p></dd><dt><span dir="ltr" lang="en">token</span></dt><dd class="description"><p>A "csrf" token retrieved from <a href="api.php__q_b5d0868928444c1c.html">action=query&amp;meta=tokens</a>
