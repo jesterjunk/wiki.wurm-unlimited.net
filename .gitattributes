@@ -1,0 +1,5 @@
+# Maintain consistent line endings across platforms.
+* text=auto eol=lf
+# Preserve extracted binary payloads byte-for-byte.
+/_assets/** -text
+/_assets/css/** text eol=lf
