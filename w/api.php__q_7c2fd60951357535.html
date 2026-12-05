@@ -1,7 +1,14 @@
 <!DOCTYPE html>
 
 <html class="client-nojs" dir="ltr" lang="en">
-<head><meta charset="utf-8"/><meta content="default-src 'none'; img-src data:; style-src 'unsafe-inline' data:; font-src data:; media-src data:; base-uri 'none'; form-action 'self'" http-equiv="Content-Security-Policy"/>
+<head><meta charset="utf-8"/><meta content="default-src 'none'; img-src data:; style-src 'unsafe-inline' data:; font-src data:; media-src data:; base-uri 'none'; form-action 'self'; script-src 'sha256-ajGVzMomcWYqYRJNry78zxqoU/AX6a0j/6rNx2vh4xE='; connect-src 'self'" http-equiv="Content-Security-Policy"/><script defer src="../url-replacements.js" integrity="sha256-ajGVzMomcWYqYRJNry78zxqoU/AX6a0j/6rNx2vh4xE="></script><style id="wurm-url-gate-style">
+#wurm-url-gate[hidden],#wurm-url-gate [hidden]{display:none!important}
+#wurm-url-gate{position:fixed;bottom:1rem;right:1rem;z-index:2147483647;box-sizing:border-box;width:min(26rem,calc(100% - 2rem));padding:1rem;background:#fff;color:#202122;border:1px solid #a2a9b1;border-radius:4px;box-shadow:0 2px 12px #0003;font:14px/1.5 sans-serif;text-align:left}
+#wurm-url-gate strong{display:block;font-size:16px;color:#202122}#wurm-url-gate p{margin:.5em 0;color:#202122}#wurm-url-gate button{margin:.35em .4em 0 0;padding:.4em .7em;color:#202122;background:#f8f9fa;border:1px solid #a2a9b1;cursor:pointer}
+#wurm-url-gate[data-state=loading]{animation:wurm-gate-reveal 150ms 120ms both}#wurm-url-gate[data-state=loading] strong:before{content:'';display:inline-block;width:.8em;height:.8em;margin-right:.5em;border:2px solid #c8ccd1;border-top-color:#36c;border-radius:50%;animation:wurm-gate-spin .8s linear infinite}
+@keyframes wurm-gate-spin{to{transform:rotate(360deg)}}@keyframes wurm-gate-reveal{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){#wurm-url-gate[data-state=loading],#wurm-url-gate[data-state=loading] strong:before{animation:none}}
+a[data-wurm-pending-url],area[data-wurm-pending-url]{cursor:wait!important;color:#72777d!important}
+</style>
 
 <title>MediaWiki API help - Wurm Unlimited</title>
 
@@ -17,17 +24,17 @@
 
 <!--[if lt IE 9]><script src="/w/resources/lib/html5shiv/html5shiv.js"></script><![endif]-->
 <style>.archive-missing { text-decoration: underline dotted; }</style></head>
-<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns--1 ns-special mw-special-ApiHelp page-Special_ApiHelp rootpage-Special_ApiHelp skin-apioutput action-view">
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns--1 ns-special mw-special-ApiHelp page-Special_ApiHelp rootpage-Special_ApiHelp skin-apioutput action-view"><aside id="wurm-url-gate" data-state="loading" role="status" aria-live="polite"><strong>Updating external links</strong><p id="wurm-url-message">External links are locked until URL replacements load. JavaScript is required.</p><button type="button" id="wurm-url-retry" hidden>Retry</button><button type="button" id="wurm-url-originals" hidden>Use original links</button></aside>
 <div class="mw-body" role="main">
 <h1 class="firstHeading">MediaWiki API help</h1>
 <div class="mw-body-content">
 <div id="mw-content-text"><p>This is an auto-generated MediaWiki API documentation page.
-</p><p>Documentation and examples: <a class="external free" href="https://www.mediawiki.org/wiki/API">https://www.mediawiki.org/wiki/API</a>
+</p><p>Documentation and examples: <a class="external free" data-wurm-pending-url="https://www.mediawiki.org/wiki/API">https://www.mediawiki.org/wiki/API</a>
 </p><h2 class="apihelp-header apihelp-module-name" dir="ltr" id="query+links" lang="en">prop=links (pl)</h2><div class="apihelp-linktrail">(<a class="apihelp-linktrail" dir="ltr" href="api.php__q_036d92d3c52c54b8.html" lang="en">main</a> | <a class="apihelp-linktrail" dir="ltr" href="api.php__q_af0ae1d7bd308a50.html" lang="en">query</a> | <b dir="ltr" lang="en">links</b>)</div>
 <div class="apihelp-block apihelp-flags"><ul><li><span class="apihelp-flag-readrights">This module requires read rights.</span></li><li><span class="apihelp-flag-generator">This module can be used as a generator.</span></li><li><span class="apihelp-source">Source: <span dir="ltr" lang="en">MediaWiki</span></span></li><li><span class="apihelp-license">License: <a class="archive-missing" data-archive-missing="https://wiki.wurm-unlimited.net/page/Special:Version/License/MediaWiki" href="https://wiki.wurm-unlimited.net/page/Special:Version/License/MediaWiki" title="Special:Version/License/MediaWiki [Not available in this static export]"><span dir="ltr" lang="en">GPL-2.0-or-later</span></a></span></li></ul></div>
 <p>Returns all links from the given pages.
 </p>
-<div class="apihelp-block apihelp-help-urls"><ul><li><a dir="ltr" href="https://www.mediawiki.org/wiki/Special:MyLanguage/API:Links">https://www.mediawiki.org/wiki/Special:MyLanguage/API:Links</a></li></ul></div>
+<div class="apihelp-block apihelp-help-urls"><ul><li><a dir="ltr" data-wurm-pending-url="https://www.mediawiki.org/wiki/Special:MyLanguage/API:Links">https://www.mediawiki.org/wiki/Special:MyLanguage/API:Links</a></li></ul></div>
 <div class="apihelp-block apihelp-parameters"><div class="apihelp-block-head">Parameters:</div><dl><dt><span dir="ltr" lang="en">plnamespace</span></dt><dd class="description"><p>Show links in these namespaces only.
 </p></dd><dd class="info">Values (separate with <kbd>|</kbd> or <a href="api.php__q_036d92d3c52c54b8.html#main.2Fdatatypes">alternative</a>): -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</dd><dd class="info">To specify all values, use <kbd>*</kbd>.</dd><dt><span dir="ltr" lang="en">pllimit</span></dt><dd class="description"><p>How many links to return.
 </p></dd><dd class="info">No more than 500 (5,000 for bots) allowed.</dd><dd class="info">Type: integer or <kbd>max</kbd></dd><dd class="info">Default: <span dir="auto">10</span></dd><dt><span dir="ltr" lang="en">plcontinue</span></dt><dd class="description"><p>When more results are available, use this to continue.

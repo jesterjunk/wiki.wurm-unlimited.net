@@ -1,7 +1,14 @@
 <!DOCTYPE html>
 
 <html class="client-nojs" dir="ltr" lang="en">
-<head><meta charset="utf-8"/><meta content="default-src 'none'; img-src data:; style-src 'unsafe-inline' data:; font-src data:; media-src data:; base-uri 'none'; form-action 'self'" http-equiv="Content-Security-Policy"/>
+<head><meta charset="utf-8"/><meta content="default-src 'none'; img-src data:; style-src 'unsafe-inline' data:; font-src data:; media-src data:; base-uri 'none'; form-action 'self'; script-src 'sha256-ajGVzMomcWYqYRJNry78zxqoU/AX6a0j/6rNx2vh4xE='; connect-src 'self'" http-equiv="Content-Security-Policy"/><script defer src="../url-replacements.js" integrity="sha256-ajGVzMomcWYqYRJNry78zxqoU/AX6a0j/6rNx2vh4xE="></script><style id="wurm-url-gate-style">
+#wurm-url-gate[hidden],#wurm-url-gate [hidden]{display:none!important}
+#wurm-url-gate{position:fixed;bottom:1rem;right:1rem;z-index:2147483647;box-sizing:border-box;width:min(26rem,calc(100% - 2rem));padding:1rem;background:#fff;color:#202122;border:1px solid #a2a9b1;border-radius:4px;box-shadow:0 2px 12px #0003;font:14px/1.5 sans-serif;text-align:left}
+#wurm-url-gate strong{display:block;font-size:16px;color:#202122}#wurm-url-gate p{margin:.5em 0;color:#202122}#wurm-url-gate button{margin:.35em .4em 0 0;padding:.4em .7em;color:#202122;background:#f8f9fa;border:1px solid #a2a9b1;cursor:pointer}
+#wurm-url-gate[data-state=loading]{animation:wurm-gate-reveal 150ms 120ms both}#wurm-url-gate[data-state=loading] strong:before{content:'';display:inline-block;width:.8em;height:.8em;margin-right:.5em;border:2px solid #c8ccd1;border-top-color:#36c;border-radius:50%;animation:wurm-gate-spin .8s linear infinite}
+@keyframes wurm-gate-spin{to{transform:rotate(360deg)}}@keyframes wurm-gate-reveal{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){#wurm-url-gate[data-state=loading],#wurm-url-gate[data-state=loading] strong:before{animation:none}}
+a[data-wurm-pending-url],area[data-wurm-pending-url]{cursor:wait!important;color:#72777d!important}
+</style>
 
 <title>MediaWiki API result - Wurm Unlimited</title>
 
@@ -17,13 +24,13 @@
 
 <!--[if lt IE 9]><script src="/w/resources/lib/html5shiv/html5shiv.js"></script><![endif]-->
 <style>.archive-missing { text-decoration: underline dotted; }</style></head>
-<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns--1 ns-special mw-special-ApiHelp page-Special_ApiHelp rootpage-Special_ApiHelp skin-apioutput action-view">
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns--1 ns-special mw-special-ApiHelp page-Special_ApiHelp rootpage-Special_ApiHelp skin-apioutput action-view"><aside id="wurm-url-gate" data-state="loading" role="status" aria-live="polite"><strong>Updating external links</strong><p id="wurm-url-message">External links are locked until URL replacements load. JavaScript is required.</p><button type="button" id="wurm-url-retry" hidden>Retry</button><button type="button" id="wurm-url-originals" hidden>Use original links</button></aside>
 <div class="mw-body" role="main">
 <h1 class="firstHeading">MediaWiki API result</h1>
 <div class="mw-body-content">
 <div id="mw-content-text"><div class="api-pretty-header"><p>This is the HTML representation of the JSON format. HTML is good for debugging, but is unsuitable for application use.
 </p><p>Specify the <var>format</var> parameter to change the output format. To see the non-HTML representation of the JSON format, set <a class="external text archive-missing" data-archive-missing="https://wiki.wurm-unlimited.net/w/api.php?action=query&amp;generator=search&amp;gsrsearch=meaning&amp;prop=info&amp;format=json" href="https://wiki.wurm-unlimited.net/w/api.php?action=query&amp;generator=search&amp;gsrsearch=meaning&amp;prop=info&amp;format=json" rel="nofollow" title="[Not available in this static export]"><kbd>format=json</kbd></a>.
-</p><p>See the <a class="extiw" href="https://www.mediawiki.org/wiki/API" title="mw:API">complete documentation</a>, or the <a href="api.php__q_036d92d3c52c54b8.html">API help</a> for more information.
+</p><p>See the <a class="extiw" title="mw:API" data-wurm-pending-url="https://www.mediawiki.org/wiki/API">complete documentation</a>, or the <a href="api.php__q_036d92d3c52c54b8.html">API help</a> for more information.
 </p></div><pre class="api-pretty-content">{
     "batchcomplete": ""
 }</pre></div><div class="printfooter">
